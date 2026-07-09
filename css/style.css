@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: Playfair Display, sans-serif;
+  margin: 0;
+  padding: 1rem;
+  line-height: 1.5;
+  background-color: #fff0cb;
+}
+
+h1,
+h2,
+dt {
+  font-family: Orbitron;
+  font-style: italic;
+}
+
+dt {
+  color: #ff0000;
+  font-weight: bold;
+}
+
+h1 {
+  color: red;
+  font-style: normal;
+  text-decoration: underline;
+}
+
+ul {
+  font-size: 1rem;
+}
+
+a {
+  color: brown;
+}
+
+a:hover {
+  background-color: white;
+  color: brown;
+}
+
+.maincard {
+  padding: 1rem;
+  margin: 0 auto;
+  max-width: 600px;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  header {
+    justify-content: center;
+  }
+  nav ul {
+    justify-content: center;
+  }
+}
+
+@media (min-width: 550px) {
+  .maincard {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3rem;
+  }
+  img {
+    grid-column: 1/4;
+  }
+}
+
+.card {
+  border: 2px solid red;
+  border-radius: 5px;
+  padding: 0.5rem;
+  text-align: center;
+  display: block;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 40px;
+  padding: 1rem;
+  text-align: center;
+}
+
+header {
+  padding: 2rem;
+  margin: 0 auto;
+
+  display: flex;
+  flex-flow: row wrap;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+nav ul {
+  padding: 2rem;
+  margin: 0;
+  list-style-type: none;
+
+  display: flex;
+  gap: 2rem;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+}
